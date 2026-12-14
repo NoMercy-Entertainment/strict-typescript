@@ -1,5 +1,7 @@
 # @nomercy-entertainment/strict-typescript
 
+This package now lives in `typescript/` of [NoMercy-Entertainment/code-standards](https://github.com/NoMercy-Entertainment/code-standards).
+
 One package gives any TypeScript project the NoMercy strict rules.
 It holds an ESLint flat config, twelve custom rules, five tsconfig presets, an editorconfig, shared cspell, jscpd and oxlint configs, two git hooks, and a command that sets all of it up.
 Add it once and never copy rule files between projects again.
